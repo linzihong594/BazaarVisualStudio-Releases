@@ -24,6 +24,27 @@
       ],
       "voice_count": 9,
       "has_pvp_anim": true
+    },
+    {
+      "pack_id": "bvs.hetaihou.shexieweixin",
+      "name": "何太后 · 蛇蝎为心",
+      "operator": "何太后",
+      "skin_subtitle": "蛇蝎为心",
+      "series": "BVS 自制",
+      "version": "1.0.0",
+      "asset_name": "bvs.hetaihou.shexieweixin-1.0.0.zip",
+      "download_url": "https://github.com/linzihong594/BazaarVisualStudio-Releases/releases/download/skin-bvs.hetaihou.shexieweixin-v1.0.0/bvs.hetaihou.shexieweixin-1.0.0.zip",
+      "sha256": "6b962e3fc0d3d453c480ed6f148812bd556cc17bdcea0db8685f38cf4b929ff6",
+      "size": 18098339,
+      "thumb_url": "https://github.com/linzihong594/BazaarVisualStudio-Releases/releases/download/skin-bvs.hetaihou.shexieweixin-v1.0.0/portrait.png",
+      "tags": [
+        "三国",
+        "动态头像",
+        "攻击出框",
+        "无专属配音"
+      ],
+      "voice_count": 0,
+      "has_pvp_anim": true
     }
   ]
 }
