@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "catalog_name": "BVS 自制",
+  "repo": "linzihong594/BazaarVisualStudio-Releases",
+  "updated_at_utc": "2026-12-12",
+  "packs": [
+    {
+      "pack_id": "bvs.shenling.zhuyu",
+      "name": "沈翎 · 朱羽",
+      "operator": "沈翎",
+      "skin_subtitle": "朱羽",
+      "series": "BVS 自制",
+      "version": "1.0.0",
+      "asset_name": "bvs.shenling.zhuyu-1.0.0.zip",
+      "download_url": "https://github.com/linzihong594/BazaarVisualStudio-Releases/releases/download/skin-bvs.shenling.zhuyu-v1.0.0/bvs.shenling.zhuyu-1.0.0.zip",
+      "sha256": "c7ed50e8660fba71b40bc98af6d58e1d09262010ef4e3f01f5934e834fe55c40",
+      "size": 12300440,
+      "thumb_url": "https://github.com/linzihong594/BazaarVisualStudio-Releases/releases/download/skin-bvs.shenling.zhuyu-v1.0.0/portrait.png",
+      "tags": [
+        "三国",
+        "原创",
+        "无专属配音"
+      ],
+      "voice_count": 0,
+      "has_pvp_anim": true
+    }
+  ]
+}
