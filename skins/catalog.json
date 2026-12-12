@@ -10,18 +10,19 @@
       "operator": "沈翎",
       "skin_subtitle": "朱羽",
       "series": "BVS 自制",
-      "version": "1.0.0",
-      "asset_name": "bvs.shenling.zhuyu-1.0.0.zip",
-      "download_url": "https://github.com/linzihong594/BazaarVisualStudio-Releases/releases/download/skin-bvs.shenling.zhuyu-v1.0.0/bvs.shenling.zhuyu-1.0.0.zip",
-      "sha256": "c7ed50e8660fba71b40bc98af6d58e1d09262010ef4e3f01f5934e834fe55c40",
-      "size": 12300440,
-      "thumb_url": "https://github.com/linzihong594/BazaarVisualStudio-Releases/releases/download/skin-bvs.shenling.zhuyu-v1.0.0/portrait.png",
+      "version": "1.1.0",
+      "asset_name": "bvs.shenling.zhuyu-1.1.0.zip",
+      "download_url": "https://github.com/linzihong594/BazaarVisualStudio-Releases/releases/download/skin-bvs.shenling.zhuyu-v1.1.0/bvs.shenling.zhuyu-1.1.0.zip",
+      "sha256": "4bd7b1d874f1b73b44e799b97c90d96cc62d335227db5e581fd027a7761fad44",
+      "size": 12999928,
+      "thumb_url": "https://github.com/linzihong594/BazaarVisualStudio-Releases/releases/download/skin-bvs.shenling.zhuyu-v1.1.0/portrait.png",
       "tags": [
         "三国",
         "原创",
-        "无专属配音"
+        "中文配音",
+        "凤凰出框"
       ],
-      "voice_count": 0,
+      "voice_count": 9,
       "has_pvp_anim": true
     }
   ]
