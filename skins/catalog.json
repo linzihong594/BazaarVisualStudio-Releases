@@ -2,49 +2,6 @@
   "schema_version": 1,
   "catalog_name": "BVS 自制",
   "repo": "linzihong594/BazaarVisualStudio-Releases",
-  "updated_at_utc": "2026-12-12",
-  "packs": [
-    {
-      "pack_id": "bvs.shenling.zhuyu",
-      "name": "沈翎 · 朱羽",
-      "operator": "沈翎",
-      "skin_subtitle": "朱羽",
-      "series": "BVS 自制",
-      "version": "1.1.0",
-      "asset_name": "bvs.shenling.zhuyu-1.1.0.zip",
-      "download_url": "https://github.com/linzihong594/BazaarVisualStudio-Releases/releases/download/skin-bvs.shenling.zhuyu-v1.1.0/bvs.shenling.zhuyu-1.1.0.zip",
-      "sha256": "4bd7b1d874f1b73b44e799b97c90d96cc62d335227db5e581fd027a7761fad44",
-      "size": 12999928,
-      "thumb_url": "https://github.com/linzihong594/BazaarVisualStudio-Releases/releases/download/skin-bvs.shenling.zhuyu-v1.1.0/portrait.png",
-      "tags": [
-        "三国",
-        "原创",
-        "中文配音",
-        "凤凰出框"
-      ],
-      "voice_count": 9,
-      "has_pvp_anim": true
-    },
-    {
-      "pack_id": "bvs.hetaihou.shexieweixin",
-      "name": "何太后 · 蛇蝎为心",
-      "operator": "何太后",
-      "skin_subtitle": "蛇蝎为心",
-      "series": "BVS 自制",
-      "version": "1.0.0",
-      "asset_name": "bvs.hetaihou.shexieweixin-1.0.0.zip",
-      "download_url": "https://github.com/linzihong594/BazaarVisualStudio-Releases/releases/download/skin-bvs.hetaihou.shexieweixin-v1.0.0/bvs.hetaihou.shexieweixin-1.0.0.zip",
-      "sha256": "6b962e3fc0d3d453c480ed6f148812bd556cc17bdcea0db8685f38cf4b929ff6",
-      "size": 18098339,
-      "thumb_url": "https://github.com/linzihong594/BazaarVisualStudio-Releases/releases/download/skin-bvs.hetaihou.shexieweixin-v1.0.0/portrait.png",
-      "tags": [
-        "三国",
-        "动态头像",
-        "攻击出框",
-        "无专属配音"
-      ],
-      "voice_count": 0,
-      "has_pvp_anim": true
-    }
-  ]
+  "updated_at_utc": "2026-12-18",
+  "packs": []
 }
